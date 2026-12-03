@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:26:13+08:00",
+ "generated_at": "2026-12-03T23:23:10+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -24,7 +24,7 @@
    "strong": true
   },
   {
-   "title": "Edge AI Daily 早报（12月2日）",
+   "title": "Edge AI Daily 早报（12月3日）",
    "source": "钛媒体",
    "pool": "官网",
    "score": 90.0,
@@ -33,16 +33,16 @@
    "strong": true
   },
   {
-   "title": "两部门联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》",
-   "source": "新京报",
-   "pool": "官网",
-   "score": 70.0,
+   "title": "核电站搞出新副业，竟然是产珍珠？！",
+   "source": "科普中国",
+   "pool": "微信",
+   "score": 78.0,
    "signals": {
-    "宣传通稿腔": [
-     "贯彻落实"
+    "标题党": [
+     "竟然"
     ],
     "空泛无数据": [
-     "正文1500字仅3个数字"
+     "正文1500字仅4个数字"
     ]
    },
    "signal_count": 2,
@@ -52,12 +52,13 @@
  "quality_priority_warnings": [],
  "research_topics": [
   "企业宣传稿 通稿 自动识别 NLP 特征",
+  "标题党 clickbait 检测 中文 2026",
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 339,
-  "RSS": 1350,
-  "官网": 210
+  "微信": 319,
+  "RSS": 1338,
+  "官网": 195
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
