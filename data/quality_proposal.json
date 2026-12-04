@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:23:10+08:00",
+ "generated_at": "2026-12-05T05:15:51+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -14,7 +14,7 @@
    "title": "一块动力电池，怎样才算“聪明”？",
    "source": "NE时代新能源",
    "pool": "微信",
-   "score": 100,
+   "score": 95.0,
    "signals": {
     "宣传通稿腔": [
      "圆满落幕"
@@ -24,19 +24,42 @@
    "strong": true
   },
   {
-   "title": "Edge AI Daily 早报（12月3日）",
-   "source": "钛媒体",
+   "title": "涉企收费监管首部专门规章出台，四类乱收费行为被禁止",
+   "source": "新京报",
    "pool": "官网",
-   "score": 90.0,
-   "signals": {},
-   "signal_count": 0,
-   "strong": true
+   "score": 73.0,
+   "signals": {
+    "宣传通稿腔": [
+     "贯彻落实"
+    ],
+    "空泛无数据": [
+     "正文1500字仅0个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
   },
   {
    "title": "核电站搞出新副业，竟然是产珍珠？！",
    "source": "科普中国",
    "pool": "微信",
-   "score": 78.0,
+   "score": 72.0,
+   "signals": {
+    "标题党": [
+     "竟然"
+    ],
+    "空泛无数据": [
+     "正文1500字仅4个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
+  {
+   "title": "核电站搞出新副业，竟然是产珍珠？",
+   "source": "科普中国",
+   "pool": "官网",
+   "score": 70.0,
    "signals": {
     "标题党": [
      "竟然"
@@ -56,9 +79,9 @@
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 319,
-  "RSS": 1338,
-  "官网": 195
+  "微信": 312,
+  "RSS": 1401,
+  "官网": 211
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
