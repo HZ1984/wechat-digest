@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:59:39+08:00",
+ "generated_at": "2026-12-07T04:59:22+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,29 +11,12 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
-   "title": "科技早报 | 个人在二手平台折价转让闲置物品无需缴个税；微信将加强自媒体账号核验",
-   "source": "界面新闻",
+   "title": "Edge AI Daily 早报（12月6日）",
+   "source": "钛媒体",
    "pool": "官网",
    "score": 94.0,
-   "signals": {
-    "合集栏目稿": [
-     "命中「科技早报 |」"
-    ]
-   },
-   "signal_count": 1,
-   "strong": true
-  },
-  {
-   "title": "汽车早报｜奔驰辟谣召回短信 广汽集团11月汽车销量同比下降30.11%",
-   "source": "界面新闻",
-   "pool": "官网",
-   "score": 90.0,
-   "signals": {
-    "合集栏目稿": [
-     "命中「汽车早报｜」"
-    ]
-   },
-   "signal_count": 1,
+   "signals": {},
+   "signal_count": 0,
    "strong": true
   },
   {
@@ -46,23 +29,10 @@
    "strong": true
   },
   {
-   "title": "一块动力电池，怎样才算“聪明”？",
-   "source": "NE时代新能源",
-   "pool": "微信",
-   "score": 88.0,
-   "signals": {
-    "宣传通稿腔": [
-     "圆满落幕"
-    ]
-   },
-   "signal_count": 1,
-   "strong": true
-  },
-  {
    "title": "核电站搞出新副业，竟然是产珍珠？！",
    "source": "科普中国",
    "pool": "微信",
-   "score": 66.0,
+   "score": 61.0,
    "signals": {
     "标题党": [
      "竟然"
@@ -77,15 +47,13 @@
  ],
  "quality_priority_warnings": [],
  "research_topics": [
-  "企业宣传稿 通稿 自动识别 NLP 特征",
   "标题党 clickbait 检测 中文 2026",
-  "内容信息密度 评估 指标 信息熵",
-  "newsletter 选题 单篇深度 vs 资讯合集 精读摘要"
+  "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 320,
-  "RSS": 1255,
-  "官网": 207
+  "微信": 313,
+  "RSS": 1217,
+  "官网": 196
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
