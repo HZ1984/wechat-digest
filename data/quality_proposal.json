@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:59:22+08:00",
+ "generated_at": "2026-12-08T10:41:09+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,34 +11,66 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
-   "title": "Edge AI Daily 早报（12月6日）",
-   "source": "钛媒体",
-   "pool": "官网",
-   "score": 94.0,
-   "signals": {},
-   "signal_count": 0,
-   "strong": true
-  },
-  {
-   "title": "Edge AI Daily 早报（12月5日）",
-   "source": "钛媒体",
-   "pool": "官网",
-   "score": 90.0,
-   "signals": {},
-   "signal_count": 0,
-   "strong": true
-  },
-  {
-   "title": "核电站搞出新副业，竟然是产珍珠？！",
-   "source": "科普中国",
+   "title": "路透早报：12月7日",
+   "source": "路透财经早报",
    "pool": "微信",
-   "score": 61.0,
+   "score": 100,
+   "signals": {},
+   "signal_count": 0,
+   "strong": true
+  },
+  {
+   "title": "Edge AI Daily 早报（12月7日）",
+   "source": "钛媒体",
+   "pool": "官网",
+   "score": 88.0,
+   "signals": {},
+   "signal_count": 0,
+   "strong": true
+  },
+  {
+   "title": "证监会拟立新规 严惩内幕交易行为",
+   "source": "财经杂志",
+   "pool": "官网",
+   "score": 72.0,
    "signals": {
-    "标题党": [
-     "竟然"
+    "宣传通稿腔": [
+     "贯彻落实"
     ],
     "空泛无数据": [
-     "正文1500字仅4个数字"
+     "正文1500字仅7个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
+  {
+   "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
+   "source": "中国发展改革",
+   "pool": "微信",
+   "score": 67.0,
+   "signals": {
+    "宣传通稿腔": [
+     "重要讲话"
+    ],
+    "空泛无数据": [
+     "正文1500字仅7个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
+  {
+   "title": "中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
+   "source": "海关发布",
+   "pool": "微信",
+   "score": 67.0,
+   "signals": {
+    "宣传通稿腔": [
+     "重要讲话"
+    ],
+    "空泛无数据": [
+     "正文1500字仅7个数字"
     ]
    },
    "signal_count": 2,
@@ -47,13 +79,13 @@
  ],
  "quality_priority_warnings": [],
  "research_topics": [
-  "标题党 clickbait 检测 中文 2026",
+  "企业宣传稿 通稿 自动识别 NLP 特征",
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 313,
-  "RSS": 1217,
-  "官网": 196
+  "微信": 356,
+  "RSS": 1344,
+  "官网": 210
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
