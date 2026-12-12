@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:15:41+08:00",
+ "generated_at": "2026-12-12T14:13:45+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,35 +11,10 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
-   "title": "精品立起来、人才冒出来、文化走进去，上海文艺界代表共议未来五年",
-   "source": "澎湃新闻",
-   "pool": "官网",
-   "score": 94.0,
-   "signals": {
-    "宣传通稿腔": [
-     "重要讲话"
-    ],
-    "空泛无数据": [
-     "正文1500字仅11个数字"
-    ]
-   },
-   "signal_count": 2,
-   "strong": false
-  },
-  {
-   "title": "Edge AI Daily 早报（12月11日）",
-   "source": "钛媒体",
-   "pool": "官网",
-   "score": 86.0,
-   "signals": {},
-   "signal_count": 0,
-   "strong": true
-  },
-  {
    "title": "路透早报：12月7日",
    "source": "路透财经早报",
    "pool": "微信",
-   "score": 83.0,
+   "score": 76.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
@@ -48,7 +23,7 @@
    "title": "听！这些“随州声音”，字字滚烫！",
    "source": "南方周末",
    "pool": "官网",
-   "score": 69.0,
+   "score": 63.0,
    "signals": {
     "宣传通稿腔": [
      "纷纷表示",
@@ -62,17 +37,18 @@
    "strong": false
   },
   {
-   "title": "习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
-   "source": "海关发布",
-   "pool": "微信",
-   "score": 60.0,
+   "title": "央行：综合运用降准降息等多种货币政策工具 保持流动性充裕",
+   "source": "21世纪经济报道",
+   "pool": "官网",
+   "score": 62.0,
    "signals": {
     "宣传通稿腔": [
      "重要讲话",
-     "深入学习贯彻"
+     "深入学习贯彻",
+     "贯彻落实"
     ],
     "空泛无数据": [
-     "正文1500字仅6个数字"
+     "正文1500字仅4个数字"
     ]
    },
    "signal_count": 2,
@@ -85,9 +61,9 @@
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 376,
-  "RSS": 1309,
-  "官网": 207
+  "微信": 375,
+  "RSS": 1297,
+  "官网": 206
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
