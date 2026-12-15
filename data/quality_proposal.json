@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:01:36+08:00",
+ "generated_at": "2026-12-15T18:23:59+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -8,22 +8,52 @@
   "failed": [],
   "pass_rate": 100.0
  },
- "suspected_false_negatives": [],
+ "suspected_false_negatives": [
+  {
+   "title": "2026中欧年度演讲大会圆满落幕：AI时代，为什么还要亲自讲故事？‪",
+   "source": "欧时大参",
+   "pool": "微信",
+   "length": 3367,
+   "score": 78.0,
+   "reasons": [
+    "正文 3367 字",
+    "时效+20(今天)",
+    "命中兴趣: ai、科技"
+   ]
+  }
+ ],
  "suspected_false_positives": [
   {
-   "title": "Edge AI Daily 早报（12月13日）",
+   "title": "Edge AI Daily 早报（12月15日）",
    "source": "钛媒体",
    "pool": "官网",
-   "score": 88.0,
+   "score": 94.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
   },
   {
+   "title": "证监会：全力守护资本市场安全稳定",
+   "source": "财经杂志",
+   "pool": "官网",
+   "score": 77.0,
+   "signals": {
+    "宣传通稿腔": [
+     "重要讲话",
+     "贯彻落实"
+    ],
+    "空泛无数据": [
+     "正文1500字仅1个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
+  {
    "title": "听！这些“随州声音”，字字滚烫！",
    "source": "南方周末",
    "pool": "官网",
-   "score": 63.0,
+   "score": 69.0,
    "signals": {
     "宣传通稿腔": [
      "纷纷表示",
@@ -39,13 +69,14 @@
  ],
  "quality_priority_warnings": [],
  "research_topics": [
+  "低信息密度内容 误杀 判定 阈值 内容策展",
   "企业宣传稿 通稿 自动识别 NLP 特征",
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 410,
-  "RSS": 1284,
-  "官网": 207
+  "微信": 396,
+  "RSS": 1392,
+  "官网": 212
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
