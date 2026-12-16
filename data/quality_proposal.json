@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:23:59+08:00",
+ "generated_at": "2026-12-16T14:11:08+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -14,40 +14,62 @@
    "source": "欧时大参",
    "pool": "微信",
    "length": 3367,
-   "score": 78.0,
+   "score": 72.0,
    "reasons": [
     "正文 3367 字",
-    "时效+20(今天)",
+    "时效+14(1天前)",
     "命中兴趣: ai、科技"
    ]
   }
  ],
  "suspected_false_positives": [
   {
-   "title": "Edge AI Daily 早报（12月15日）",
+   "title": "汽车早报｜比亚迪辅助驾驶车型保有量超441万辆 通用汽车调整高管架构",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 90.0,
+   "signals": {
+    "合集栏目稿": [
+     "命中「汽车早报｜」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "Edge AI Daily 早报（12月16日）",
    "source": "钛媒体",
    "pool": "官网",
-   "score": 94.0,
+   "score": 86.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
   },
   {
-   "title": "证监会：全力守护资本市场安全稳定",
-   "source": "财经杂志",
+   "title": "能源早报 | 协鑫能科实控人朱共山被证监会立案；华能海门电厂5号机组正式投产",
+   "source": "界面新闻",
    "pool": "官网",
-   "score": 77.0,
+   "score": 82.0,
    "signals": {
-    "宣传通稿腔": [
-     "重要讲话",
-     "贯彻落实"
-    ],
-    "空泛无数据": [
-     "正文1500字仅1个数字"
+    "合集栏目稿": [
+     "命中「能源早报 |」"
     ]
    },
-   "signal_count": 2,
-   "strong": false
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "打新早报| AI光互连核心标的羲禾科技申购，全球市占率13%的硅光芯片龙头",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 75.0,
+   "signals": {
+    "合集栏目稿": [
+     "命中「打新早报|」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
   },
   {
    "title": "听！这些“随州声音”，字字滚烫！",
@@ -65,18 +87,37 @@
    },
    "signal_count": 2,
    "strong": false
+  },
+  {
+   "title": "深交所：稳字当头 全力维护市场平稳",
+   "source": "财经杂志",
+   "pool": "官网",
+   "score": 62.0,
+   "signals": {
+    "宣传通稿腔": [
+     "重要讲话",
+     "深入学习贯彻",
+     "贯彻落实"
+    ],
+    "空泛无数据": [
+     "正文1234字仅4个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
   }
  ],
  "quality_priority_warnings": [],
  "research_topics": [
   "低信息密度内容 误杀 判定 阈值 内容策展",
   "企业宣传稿 通稿 自动识别 NLP 特征",
-  "内容信息密度 评估 指标 信息熵"
+  "内容信息密度 评估 指标 信息熵",
+  "newsletter 选题 单篇深度 vs 资讯合集 精读摘要"
  ],
  "pool_sizes": {
-  "微信": 396,
-  "RSS": 1392,
-  "官网": 212
+  "微信": 380,
+  "RSS": 1483,
+  "官网": 208
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
