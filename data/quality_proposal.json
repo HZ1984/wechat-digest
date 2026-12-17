@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:26:45+08:00",
+ "generated_at": "2026-12-18T02:07:26+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -14,15 +14,31 @@
    "source": "欧时大参",
    "pool": "微信",
    "length": 3367,
-   "score": 72.0,
+   "score": 66.0,
    "reasons": [
     "正文 3367 字",
-    "时效+14(1天前)",
+    "时效+8(2天前)",
     "命中兴趣: ai、科技"
    ]
   }
  ],
  "suspected_false_positives": [
+  {
+   "title": "沪深交易所：全力维护市场平稳运行",
+   "source": "财经杂志",
+   "pool": "官网",
+   "score": 77.0,
+   "signals": {
+    "宣传通稿腔": [
+     "贯彻落实"
+    ],
+    "空泛无数据": [
+     "正文1500字仅8个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
   {
    "title": "花27万娶同事表姐，婚后发现她常自言自语、无故发笑，说一定要“弄死谁”，还多次因精神分裂症住院",
    "source": "中国新闻周刊",
@@ -35,24 +51,6 @@
    },
    "signal_count": 1,
    "strong": true
-  },
-  {
-   "title": "深交所：稳字当头 全力维护市场平稳",
-   "source": "财经杂志",
-   "pool": "官网",
-   "score": 62.0,
-   "signals": {
-    "宣传通稿腔": [
-     "重要讲话",
-     "深入学习贯彻",
-     "贯彻落实"
-    ],
-    "空泛无数据": [
-     "正文1234字仅4个数字"
-    ]
-   },
-   "signal_count": 2,
-   "strong": false
   }
  ],
  "quality_priority_warnings": [],
@@ -63,9 +61,9 @@
   "软文 广告 识别 规则 内容平台"
  ],
  "pool_sizes": {
-  "微信": 384,
-  "RSS": 1464,
-  "官网": 210
+  "微信": 357,
+  "RSS": 1471,
+  "官网": 208
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
