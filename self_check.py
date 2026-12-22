@@ -55,10 +55,10 @@ POOLS = [
 ]
 
 # 阈值(小时)
-WERSS_STALE_H = 12          # 本机微信池超过此值视为过期(机器未开机时顺延)
-WERSS_DEFER_H = 24          # 超过此值视为"本机可能未开机", 抑制微信池新鲜度误报
-CLOUD_STALE_H = 24          # 云端池超过此值警告
-CLOUD_CRIT_H = 48           # 云端池超过此值紧急
+WERSS_STALE_H = 24          # 本机微信池超过此值视为过期(每天18:00/22:00两次同步; 机器未开机时顺延)
+WERSS_DEFER_H = 30          # 超过此值视为"本机可能未开机", 抑制微信池新鲜度误报
+CLOUD_STALE_H = 30          # 云端池超过此值警告(每天18:05/22:05两次同步)
+CLOUD_CRIT_H = 54           # 云端池超过此值紧急
 WERSS_MIN_SOURCES = 50      # 微信源正常约 62, 低于此值告警
 WERSS_CONTENT_RATIO = 0.7   # 微信池正文占比低于此值视为正文中断
 
@@ -222,7 +222,7 @@ def classify(pools: dict, sent: dict, run_date: str, now: datetime, digest_run,
             "code": "werss_missing", "severity": "critical",
             "title": "WeRSS 微信池数据缺失",
             "detail": "云端未找到 data/werss_articles.json, 或本地从未推送。微信源是日报主干, 缺失将导致日报几乎无文可精选。",
-            "fix": "在本地 werss 目录运行 powershell 执行 run_werss_sync.ps1 (或等本机 WeRSS-Now 计划任务), "
+            "fix": "在本地 werss 目录运行 powershell 执行 run_werss_sync.ps1 -Force (或等本机 WeRSS-Evening 计划任务), "
                    "把 werss_articles.json 推送到 GitHub。",
             "subject": "【紧急·数据缺失】WeRSS 微信池未推送",
         })
@@ -253,10 +253,10 @@ def classify(pools: dict, sent: dict, run_date: str, now: datetime, digest_run,
                 "code": "werss_stale", "severity": "warning",
                 "title": "WeRSS 本地同步过期",
                 "detail": f"werss_articles.json 最后更新于 {werss['exported_at']}(约 {werss['age_h']:.0f} 小时前)。"
-                          f"本机 WeRSS-Now 计划任务应每 3 小时推送一次。",
-                "fix": "确认本机已开机且 WeRSS-Now 计划任务在运行(任务计划程序里看 NextRun/LastResult)。"
-                       f"若服务没起, 手动运行 run_werss_sync.ps1 拉起。",
-                "subject": "【注意·同步过期】WeRSS 本地数据已超过12h未更新",
+                          f"本机 WeRSS-Evening 计划任务应每天 18:00 / 22:00 推送一次。",
+                "fix": "确认本机已开机且 WeRSS-Evening 计划任务在运行(任务计划程序里看 NextRun/LastResult)。"
+                       f"若服务没起, 手动运行 run_werss_sync.ps1 -Force 拉起。",
+                "subject": "【注意·同步过期】WeRSS 本地数据已超过24h未更新",
             })
 
     # ===== B. RSS / Web 云端池(不依赖本机, 应始终新鲜) =====
@@ -279,7 +279,7 @@ def classify(pools: dict, sent: dict, run_date: str, now: datetime, digest_run,
                 "code": f"{key}_stale", "severity": sev,
                 "title": f"{label}同步停滞",
                 "detail": f"{rel} 最后更新于 {p['exported_at']}(约 {p['age_h']:.0f} 小时前)。"
-                          f"该池由 GitHub Actions 云端每 2 小时抓取, 长时间不更新说明云端工作流可能失败。",
+                          f"该池由 GitHub Actions 云端每天 18:05 / 22:05 抓取, 长时间不更新说明云端工作流可能失败。",
                 "fix": "到 GitHub Actions 查看 RSS Sync / Web 抓取工作流最近运行是否 success; 必要时手动 Run workflow。",
                 "subject": f"【{'紧急' if sev=='critical' else '注意'}·同步停滞】{label}长时间未更新",
             })
