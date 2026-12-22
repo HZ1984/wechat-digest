@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:21:02+08:00",
+ "generated_at": "2026-12-23T03:43:45+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,19 +11,26 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
+   "title": "国家发展改革委等部门：完善民企参与国家重大项目建设长效机制",
+   "source": "中国发展改革",
+   "pool": "微信",
+   "score": 100,
+   "signals": {
+    "宣传通稿腔": [
+     "贯彻落实"
+    ],
+    "空泛无数据": [
+     "正文1500字仅0个数字"
+    ]
+   },
+   "signal_count": 2,
+   "strong": false
+  },
+  {
    "title": "路透早报：12月21日",
    "source": "路透财经早报",
    "pool": "微信",
-   "score": 100,
-   "signals": {},
-   "signal_count": 0,
-   "strong": true
-  },
-  {
-   "title": "Edge AI Daily 早报（12月21日）",
-   "source": "钛媒体",
-   "pool": "官网",
-   "score": 94.0,
+   "score": 98.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
@@ -32,7 +39,7 @@
    "title": "破案了！这些车窗上的小黑点竟然是用来干这个的……",
    "source": "科普中国",
    "pool": "微信",
-   "score": 78.0,
+   "score": 72.0,
    "signals": {
     "标题党": [
      "竟然"
@@ -43,17 +50,32 @@
    },
    "signal_count": 2,
    "strong": false
+  },
+  {
+   "title": "二手车个人卖家是否适用消费者权益保护法？法官提示留痕履约",
+   "source": "21世纪经济报道",
+   "pool": "官网",
+   "score": 62.0,
+   "signals": {
+    "营销残留": [
+     "加微信"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
   }
  ],
  "quality_priority_warnings": [],
  "research_topics": [
+  "企业宣传稿 通稿 自动识别 NLP 特征",
   "标题党 clickbait 检测 中文 2026",
-  "内容信息密度 评估 指标 信息熵"
+  "内容信息密度 评估 指标 信息熵",
+  "软文 广告 识别 规则 内容平台"
  ],
  "pool_sizes": {
-  "微信": 378,
-  "RSS": 1751,
-  "官网": 214
+  "微信": 396,
+  "RSS": 1806,
+  "官网": 215
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
