@@ -1,10 +1,11 @@
 name: RSS Sync
 
-# 每 2 小时抓取各媒体官网 RSS, 过滤软文后写入 data/rss_articles.json, 供每日精选日报合并使用。
-# GitHub Actions cron 为 UTC; '15 */2 * * *' = 每 2 小时的第 15 分钟 (北京时间xx:15)。
+# 每天两次抓取各媒体官网 RSS(北京时间 18:05 / 22:05), 过滤软文后写入 data/rss_articles.json, 供每日精选日报合并使用。
+# GitHub Actions cron 为 UTC; '5 10 * * *' = 北京时间 18:05, '5 14 * * *' = 北京时间 22:05。
 on:
   schedule:
-    - cron: '15 */2 * * *'
+    - cron: '5 10 * * *'
+    - cron: '5 14 * * *'
   workflow_dispatch:        # 支持手动触发测试
 
 permissions:
