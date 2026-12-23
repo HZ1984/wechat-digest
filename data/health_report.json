@@ -1,18 +1,18 @@
 {
- "run_date": "2026-12-23",
- "checked_at": "2026-12-23T03:43:44+08:00",
+ "run_date": "2026-12-24",
+ "checked_at": "2026-12-24T03:23:17+08:00",
  "deferred": false,
- "hours_since_werss_sync": 5.6,
+ "hours_since_werss_sync": 5.3,
  "issues": [],
  "actions": [],
  "pools": {
   "werss": {
    "present": true,
    "rel": "data/werss_articles.json",
-   "exported_at": "2026-12-22 22:05",
-   "age_h": 5.6,
-   "count": 396,
-   "with_content": 396,
+   "exported_at": "2026-12-23 22:07",
+   "age_h": 5.3,
+   "count": 368,
+   "with_content": 368,
    "content_ratio": 1.0,
    "latest_pub_str": "—",
    "n_sources": 59
@@ -20,22 +20,22 @@
   "rss": {
    "present": true,
    "rel": "data/rss_articles.json",
-   "exported_at": "2026-12-22 14:44",
-   "age_h": 13.0,
-   "count": 1806,
-   "with_content": 1451,
-   "content_ratio": 0.8034330011074197,
+   "exported_at": "2026-12-24 01:12",
+   "age_h": 2.2,
+   "count": 1735,
+   "with_content": 1385,
+   "content_ratio": 0.7982708933717579,
    "latest_pub_str": "—",
    "n_sources": 4
   },
   "web": {
    "present": true,
    "rel": "data/web_articles.json",
-   "exported_at": "2026-12-22 22:10",
-   "age_h": 5.6,
-   "count": 215,
-   "with_content": 212,
-   "content_ratio": 0.986046511627907,
+   "exported_at": "2026-12-23 22:10",
+   "age_h": 5.2,
+   "count": 209,
+   "with_content": 201,
+   "content_ratio": 0.9617224880382775,
    "latest_pub_str": "—",
    "n_sources": 11
   }
