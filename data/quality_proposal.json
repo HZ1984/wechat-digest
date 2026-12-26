@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:06:37+08:00",
+ "generated_at": "2026-12-27T01:52:39+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -14,29 +14,90 @@
    "source": "自然系列",
    "pool": "微信",
    "length": 3005,
-   "score": 98.0,
+   "score": 93.0,
    "reasons": [
     "正文 3005 字",
-    "时效+8(2天前)",
+    "时效+3(3天前)",
     "命中兴趣: ai、电池"
    ]
   }
  ],
  "suspected_false_positives": [
   {
-   "title": "路透早报：12月23日",
-   "source": "路透财经早报",
-   "pool": "微信",
+   "title": "AI早报 | 马斯克：明年AI将在所有方面超越人类；冲刺量产，小鹏机器人人才集结，明年研发团队破千人",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 100,
+   "signals": {
+    "合集栏目稿": [
+     "命中「AI早报 |」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "科技早报 | 京东提前发放2026年终奖：绩效A+获12倍月薪；绿联推充电宝以旧换新计划",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 100,
+   "signals": {
+    "合集栏目稿": [
+     "命中「科技早报 |」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "汽车早报｜蒋文虎任中国一汽党委常委、副总经理 特斯拉柏林工厂计划增聘数千名员工",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 100,
+   "signals": {
+    "合集栏目稿": [
+     "命中「汽车早报｜」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "Edge AI Daily 早报（12月26日）",
+   "source": "钛媒体",
+   "pool": "官网",
    "score": 90.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
   },
   {
+   "title": "路透早报：12月23日",
+   "source": "路透财经早报",
+   "pool": "微信",
+   "score": 85.0,
+   "signals": {},
+   "signal_count": 0,
+   "strong": true
+  },
+  {
+   "title": "能源早报｜大唐潮州两台百万千瓦机组全面投产；江苏电力现货市场转入正式运行",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 82.0,
+   "signals": {
+    "合集栏目稿": [
+     "命中「能源早报｜」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
    "title": "国家发展改革委等部门：完善民企参与国家重大项目建设长效机制",
    "source": "中国发展改革",
    "pool": "微信",
-   "score": 85.0,
+   "score": 77.0,
    "signals": {
     "宣传通稿腔": [
      "贯彻落实"
@@ -52,42 +113,10 @@
    "title": "路透早报：12月21日",
    "source": "路透财经早报",
    "pool": "微信",
-   "score": 79.0,
+   "score": 72.0,
    "signals": {},
    "signal_count": 0,
    "strong": true
-  },
-  {
-   "title": "年底送礼最难的不是花钱，是不知道去哪儿买",
-   "source": "每日豆瓣",
-   "pool": "微信",
-   "score": 76.0,
-   "signals": {
-    "营销残留": [
-     "优惠券"
-    ],
-    "空泛无数据": [
-     "正文1500字仅2个数字"
-    ]
-   },
-   "signal_count": 2,
-   "strong": false
-  },
-  {
-   "title": "证监会与央行、国资委、金融监管总局等部门交流：谋划出台更多增量政策",
-   "source": "21世纪经济报道",
-   "pool": "官网",
-   "score": 63.0,
-   "signals": {
-    "宣传通稿腔": [
-     "贯彻落实"
-    ],
-    "空泛无数据": [
-     "正文500字仅0个数字"
-    ]
-   },
-   "signal_count": 2,
-   "strong": false
   }
  ],
  "quality_priority_warnings": [],
@@ -95,12 +124,12 @@
   "低信息密度内容 误杀 判定 阈值 内容策展",
   "企业宣传稿 通稿 自动识别 NLP 特征",
   "内容信息密度 评估 指标 信息熵",
-  "软文 广告 识别 规则 内容平台"
+  "newsletter 选题 单篇深度 vs 资讯合集 精读摘要"
  ],
  "pool_sizes": {
-  "微信": 361,
-  "RSS": 1422,
-  "官网": 214
+  "微信": 349,
+  "RSS": 1341,
+  "官网": 215
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
