@@ -1,41 +1,43 @@
 {
- "run_date": "2026-12-28",
- "checked_at": "2026-12-28T02:16:55+08:00",
+ "run_date": "2026-12-29",
+ "checked_at": "2026-12-29T07:05:20+08:00",
  "deferred": false,
- "hours_since_werss_sync": 4.2,
- "issues": [],
+ "hours_since_werss_sync": 0.0,
+ "issues": [
+  "werss_missing"
+ ],
  "actions": [],
  "pools": {
   "werss": {
-   "present": true,
+   "present": false,
    "rel": "data/werss_articles.json",
-   "exported_at": "2026-12-27 22:06",
-   "age_h": 4.2,
-   "count": 333,
-   "with_content": 333,
-   "content_ratio": 1.0,
+   "exported_at": "corrupt(Expecting value: line 1 column 1 (char 0))",
+   "age_h": 0.0,
+   "count": 0,
+   "with_content": 0,
+   "content_ratio": 0.0,
    "latest_pub_str": "—",
-   "n_sources": 58
+   "n_sources": 0
   },
   "rss": {
    "present": true,
    "rel": "data/rss_articles.json",
-   "exported_at": "2026-12-28 00:55",
-   "age_h": 1.4,
-   "count": 1153,
-   "with_content": 901,
-   "content_ratio": 0.7814397224631396,
+   "exported_at": "2026-12-29 04:45",
+   "age_h": 2.3,
+   "count": 943,
+   "with_content": 738,
+   "content_ratio": 0.782608695652174,
    "latest_pub_str": "—",
    "n_sources": 4
   },
   "web": {
    "present": true,
    "rel": "data/web_articles.json",
-   "exported_at": "2026-12-27 22:10",
-   "age_h": 4.1,
-   "count": 213,
-   "with_content": 208,
-   "content_ratio": 0.9765258215962441,
+   "exported_at": "2026-12-28 22:10",
+   "age_h": 8.9,
+   "count": 212,
+   "with_content": 204,
+   "content_ratio": 0.9622641509433962,
    "latest_pub_str": "—",
    "n_sources": 11
   }
