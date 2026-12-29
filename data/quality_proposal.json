@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:05:21+08:00",
+ "generated_at": "2026-12-30T04:32:02+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,30 +11,36 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
-   "title": "达尔文都震惊！自然界竟有如此“阴暗残忍”的寄生生物",
-   "source": "科普中国",
-   "pool": "官网",
-   "score": 64.0,
+   "title": "路透早报：12月29日",
+   "source": "路透财经早报",
+   "pool": "微信",
+   "score": 100,
    "signals": {
-    "标题党": [
-     "震惊"
-    ],
     "空泛无数据": [
      "正文1500字仅11个数字"
     ]
    },
-   "signal_count": 2,
-   "strong": false
+   "signal_count": 1,
+   "strong": true
+  },
+  {
+   "title": "澎湃早晚报·年终呈现丨2026，时代近景与我们的生活",
+   "source": "澎湃新闻",
+   "pool": "官网",
+   "score": 55.0,
+   "signals": {},
+   "signal_count": 0,
+   "strong": true
   }
  ],
  "quality_priority_warnings": [],
  "research_topics": [
-  "标题党 clickbait 检测 中文 2026",
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "RSS": 943,
-  "官网": 212
+  "微信": 265,
+  "RSS": 872,
+  "官网": 200
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
