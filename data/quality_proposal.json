@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:32:02+08:00",
+ "generated_at": "2026-12-31T03:58:27+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -14,22 +14,13 @@
    "title": "路透早报：12月29日",
    "source": "路透财经早报",
    "pool": "微信",
-   "score": 100,
+   "score": 96.0,
    "signals": {
     "空泛无数据": [
      "正文1500字仅11个数字"
     ]
    },
    "signal_count": 1,
-   "strong": true
-  },
-  {
-   "title": "澎湃早晚报·年终呈现丨2026，时代近景与我们的生活",
-   "source": "澎湃新闻",
-   "pool": "官网",
-   "score": 55.0,
-   "signals": {},
-   "signal_count": 0,
    "strong": true
   }
  ],
@@ -38,9 +29,9 @@
   "内容信息密度 评估 指标 信息熵"
  ],
  "pool_sizes": {
-  "微信": 265,
-  "RSS": 872,
-  "官网": 200
+  "微信": 245,
+  "RSS": 809,
+  "官网": 208
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
