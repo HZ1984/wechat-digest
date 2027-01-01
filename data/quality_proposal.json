@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:17:50+08:00",
+ "generated_at": "2027-01-02T04:36:23+08:00",
  "principle": "质量永远第一, 行业权重第二; 宁缺毋滥。本文件为提案, 不自动应用。",
  "regression": {
   "status": "pass",
@@ -11,10 +11,23 @@
  "suspected_false_negatives": [],
  "suspected_false_positives": [
   {
+   "title": "汽车早报｜理想旗下马赫心科技获2亿元人民币追加投资 零跑第二品牌独立渠道将于明年招商",
+   "source": "界面新闻",
+   "pool": "官网",
+   "score": 100,
+   "signals": {
+    "合集栏目稿": [
+     "命中「汽车早报｜」"
+    ]
+   },
+   "signal_count": 1,
+   "strong": true
+  },
+  {
    "title": "路透早报：12月29日",
    "source": "路透财经早报",
    "pool": "微信",
-   "score": 90.0,
+   "score": 85.0,
    "signals": {
     "空泛无数据": [
      "正文1500字仅11个数字"
@@ -27,7 +40,7 @@
    "title": "《求是》发表习近平文章《深入学习贯彻党的二十届五中全会精神》",
    "source": "财经杂志",
    "pool": "官网",
-   "score": 65.0,
+   "score": 59.0,
    "signals": {
     "宣传通稿腔": [
      "深入学习贯彻"
@@ -43,12 +56,13 @@
  "quality_priority_warnings": [],
  "research_topics": [
   "企业宣传稿 通稿 自动识别 NLP 特征",
-  "内容信息密度 评估 指标 信息熵"
+  "内容信息密度 评估 指标 信息熵",
+  "newsletter 选题 单篇深度 vs 资讯合集 精读摘要"
  ],
  "pool_sizes": {
-  "微信": 197,
-  "RSS": 525,
-  "官网": 212
+  "微信": 141,
+  "RSS": 417,
+  "官网": 211
  },
  "note": "确认后由 Agent 修改 digest_cloud.py 主规则, 并追加用例到 quality_regression.json 后跑回归。"
 }
